@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>404 No More • Build with Ganesh</title>
-<meta name="description" content="Draw your business in one line and see it in chrome, play with live website demos, or start a project with Ganesh.">
+<meta name="description" content="Ready-made 3D website themes from ₹499, website parts from ₹99, or a custom website by Ganesh. Try everything live first.">
 <meta name="theme-color" content="#0e0f14">
 <meta property="og:image" content="https://ganesh-umarane.github.io/links/logo.webp">
 <meta property="og:title" content="Build with Ganesh • 404 No More">
@@ -34,6 +34,13 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 strong{display:block;font-size:18px;letter-spacing:-.5px}
 .feature strong{font-size:25px;letter-spacing:-1px}
 small{display:block;font-size:14px;margin-top:4px;color:#bcbec9}
+.themes{height:auto;padding-bottom:0;background:radial-gradient(circle at 50% 100%,#4a5a1f,transparent 68%),#1b1c23}
+.themes .go{position:absolute;right:18px;top:20px;margin:0!important}
+.ring{display:block;height:150px;margin:4px -24px 0;perspective:620px;perspective-origin:50% 20%;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.ring i{display:block;position:relative;width:148px;height:92px;margin:22px auto 0;transform-style:preserve-3d;animation:spin 32s linear infinite}
+.feature .ring img{position:absolute;inset:0;width:100%;height:100%;top:0;right:0;border-radius:10px;object-fit:cover;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 0 0 1px #ffffff2e;transform:rotateY(calc(var(--n)*45deg)) translateZ(196px)}
+@keyframes spin{from{transform:translateZ(-196px) rotateX(-5deg) rotateY(0)}to{transform:translateZ(-196px) rotateX(-5deg) rotateY(-360deg)}}
+nav a:hover .ring i{animation-play-state:paused}
 .portfolio{background:var(--lime);color:#101214}
 .portfolio small{color:#303b19}
 .sites{background:radial-gradient(circle at 88% 50%,#3b3e48,transparent 62%),#1b1c23}
@@ -45,9 +52,9 @@ small{display:block;font-size:14px;margin-top:4px;color:#bcbec9}
 footer{text-align:center;margin:24px auto 0;font-size:14px;color:#c9cad1}
 footer a{display:inline-flex;align-items:center;gap:9px;padding:9px}
 footer a:hover,header a:hover{color:var(--lime);text-decoration:underline}
-@media(max-width:460px){.feature{height:124px;padding:18px}.feature strong{font-size:21px}.feature .go{margin-top:12px}small{font-size:13px}nav a{padding:14px;gap:11px}strong{font-size:16px}header{margin-bottom:21px}footer{margin-top:14px}}
+@media(max-width:460px){.themes{height:auto!important;padding-bottom:0!important}.ring{margin-inline:-18px}.feature{height:124px;padding:18px}.feature strong{font-size:21px}.feature .go{margin-top:12px}small{font-size:13px}nav a{padding:14px;gap:11px}strong{font-size:16px}header{margin-bottom:21px}footer{margin-top:14px}}
 @media(max-width:360px){.feature img{right:1%;width:28%}.app img{right:4%;width:24%}small{font-size:12px}.feature{padding:16px}p{font-size:12px}}
-@media(prefers-reduced-motion:reduce){nav a{transition:none}nav a:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){nav a{transition:none}nav a:hover{transform:none}.ring i{animation:none;transform:translateZ(-196px) rotateX(-5deg)}}
 </style>
 </head>
 <body>
@@ -57,10 +64,12 @@ footer a:hover,header a:hover{color:var(--lime);text-decoration:underline}
 <a href="https://www.instagram.com/build.withganesh/">@build.withganesh</a>
 <p>I build websites for small businesses, and share AI prompts.</p></header>
 <nav aria-label="Projects and contact">
-<a class="feature portfolio" href="https://buildwithganesh.blogspot.com/#sketch"><strong>Draw it in chrome</strong><small>One line becomes 3D art<br>for your business. Free to try.</small><svg class="go" aria-hidden="true"><use href="#arrow"/></svg><img class="cup" src="cup.webp" alt=""></a>
+<a class="feature themes" href="https://www.buildwithganesh.in/p/themes.html?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio"><strong>Website themes</strong><small>Try them live. From ₹499.</small><svg class="go" aria-hidden="true"><use href="#arrow"/></svg><span class="ring" aria-hidden="true"><i><img src="theme-noor.webp" style="--n:0" width="320" height="200" alt=""><img src="theme-dabba.webp" style="--n:1" width="320" height="200" alt=""><img src="theme-saanjh.webp" style="--n:2" width="320" height="200" alt=""><img src="theme-daybreak.webp" style="--n:3" width="320" height="200" alt=""><img src="theme-sipwave.webp" style="--n:4" width="320" height="200" alt=""><img src="theme-orbital.webp" style="--n:5" width="320" height="200" alt=""><img src="theme-lacquer.webp" style="--n:6" width="320" height="200" alt=""><img src="theme-wind.webp" style="--n:7" width="320" height="200" alt=""></i></span></a>
+<a class="feature portfolio" href="https://www.buildwithganesh.in/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio#sketch"><strong>Draw it in chrome</strong><small>One line becomes 3D art<br>for your business. Free to try.</small><svg class="go" aria-hidden="true"><use href="#arrow"/></svg><img class="cup" src="cup.webp" alt=""></a>
 <a href="https://ganesh-umarane.github.io/buildwithganesh/make.html"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span><strong>Make your website now</strong><small>See it as you type. Pay only if you love it.</small></span><svg class="go" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a href="https://www.buildwithganesh.in/p/shop.html?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8V7a3 3 0 0 1 6 0v1"/></svg></span><span><strong>Website parts</strong><small>Ten free, others from ₹99</small></span><svg class="go" aria-hidden="true"><use href="#arrow"/></svg></a>
 <a href="https://ganesh-umarane.github.io/buildwithganesh/start.html"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13a5 5 0 0 1-5 5h-6l-6 4v-5a5 5 0 0 1-2-4V8a5 5 0 0 1 5-5h9a5 5 0 0 1 5 5zM7 9h9M7 13h5"/></svg></span><span><strong>Work with me</strong><small>Tell me once, see your price</small></span><svg class="go" aria-hidden="true"><use href="#arrow"/></svg></a>
-<a class="feature sites" href="https://ganesh-umarane.github.io/buildwithganesh/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio"><strong>My websites</strong><small>Play with live demos</small><svg class="go" aria-hidden="true"><use href="#arrow"/></svg><img src="knot.png" alt=""></a>
+<a class="feature sites" href="https://www.buildwithganesh.in/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio"><strong>My website</strong><small>Demos, prices and blog</small><svg class="go" aria-hidden="true"><use href="#arrow"/></svg><img src="knot.png" alt=""></a>
 <a class="feature app" href="https://ganesh-umarane.github.io/monthnote-site/"><strong>Try Monthnote</strong><small>Track spending on Android<br>or in your browser.</small><svg class="go" aria-hidden="true"><use href="#arrow"/></svg><img src="monthnote.webp" alt=""></a>
 <a href="https://www.instagram.com/ganesh.umarane/"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></span><span><strong>@ganesh.umarane</strong><small>My personal Instagram</small></span><svg class="go" aria-hidden="true"><use href="#arrow"/></svg></a>
 </nav>
